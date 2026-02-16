@@ -1,0 +1,22 @@
+# Requirements for PhD Email Agent Project
+# Install with: pip install -r requirements.txt
+# Or with uv: uv pip install -r requirements.txt
+
+# Core LangGraph and LangChain
+langgraph>=0.0.1
+langchain>=0.1.0
+langchain-core>=0.1.0
+
+# Web scraping
+selenium>=4.0.0
+webdriver-manager>=4.0.0
+
+# Email utilities
+python-dotenv>=1.0.0
+
+# Optional: For better email templates
+Jinja2>=3.0.0
+
+# OpenAI for AI-generated emails (REQUIRED for OpenAI version)
+# This enables GPT-4o-mini to write sophisticated, personalized emails
+openai>=1.0.0
